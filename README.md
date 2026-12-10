@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0064-minimum-path-sum) |
+| [0068-text-justification](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0079-word-search) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0043-multiply-strings) |
 | [0065-valid-number](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0065-valid-number) |
+| [0068-text-justification](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0093-restore-ip-addresses) |
@@ -523,6 +525,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0059-spiral-matrix-ii) |
+| [0068-text-justification](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0068-text-justification) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/2243-calculate-digit-sum-of-a-string) |
