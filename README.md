@@ -637,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0144-binary-tree-preorder-traversal) |
+| [0155-min-stack](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0155-min-stack) |
 | [0316-remove-duplicate-letters](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0678-valid-parenthesis-string) |
@@ -747,4 +748,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0164-maximum-gap) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
