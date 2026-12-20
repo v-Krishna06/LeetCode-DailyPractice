@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0130-surrounded-regions](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0130-surrounded-regions) |
+| [0135-candy](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0164-maximum-gap) |
@@ -416,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0135-candy](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0135-candy) |
 | [0316-remove-duplicate-letters](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
