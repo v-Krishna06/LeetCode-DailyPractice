@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0062-unique-paths) |
 | [0166-fraction-to-recurring-decimal](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0166-fraction-to-recurring-decimal) |
+| [0172-factorial-trailing-zeroes](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0172-factorial-trailing-zeroes) |
 | [0319-bulb-switcher](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
