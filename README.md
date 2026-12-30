@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0164-maximum-gap) |
+| [0200-number-of-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0219-contains-duplicate-ii) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0404-sum-of-left-leaves) |
 | [0472-concatenated-words](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0472-concatenated-words) |
 | [0785-is-graph-bipartite](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0785-is-graph-bipartite) |
@@ -228,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0404-sum-of-left-leaves) |
 | [0785-is-graph-bipartite](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1254-number-of-closed-islands) |
@@ -723,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1267-count-servers-that-communicate) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -762,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/1267-count-servers-that-communicate) |
