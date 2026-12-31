@@ -598,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0187-repeated-dna-sequences) |
 | [0190-reverse-bits](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0190-reverse-bits) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/0201-bitwise-and-of-numbers-range) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/v-Krishna06/LeetCode-DailyPractice/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
